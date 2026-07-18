@@ -1,7 +1,7 @@
 {
-  "id": "tuannm3812/stellar-classification-disagreement-analysis-v1",
-  "title": "stellar-classification-disagreement-analysis-v1",
-  "code_file": "08_disagreement_analysis.ipynb",
+  "id": "tuannm3823/stellar-classification-ensemble-v3",
+  "title": "Stellar Classification - Ensemble v3",
+  "code_file": "03_model_tuning_and_ensemble.ipynb",
   "language": "python",
   "kernel_type": "notebook",
   "is_private": false,
